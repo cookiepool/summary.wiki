@@ -1,12 +1,22 @@
 # React
 - React学习教程
 > [链接地址](https://segmentfault.com/a/1190000014900731)
+- [译]我们为什么要写 super(props)?
+> [链接地址](https://juejin.im/post/5c04fea5f265da6133565696)
+- 使用React.setState需要注意的三点
+> [链接地址](https://segmentfault.com/a/1190000008271880)
+- Props 和 State
+> [链接地址](https://juejin.im/post/5ad458c7f265da239c7bd37c)
+> [链接地址](https://segmentfault.com/a/1190000011184076)
+
 # React Router
 - react-router和react-router-dom的区别
 > [链接地址](https://blog.csdn.net/weixin_37242696/article/details/80738392)
+
 # React Redux
 - 简述react、redux、react-redux、redux-saga、dva之间的关系
 > [链接地址](https://www.cnblogs.com/shzj/p/11174802.html)
+
 # create-react-app
 - 通过create-react-app从零搭建react环境
 > [链接地址](https://segmentfault.com/a/1190000015301231)
