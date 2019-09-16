@@ -3,8 +3,8 @@
 > [链接地址](http://huziketang.mangojuice.top/books/react/)
 - [Create React App 中文文档](https://www.html.cn/create-react-app/)
 > html中文网翻译好的中文版，英语不好的有福了！[英文版在这儿](https://create-react-app.dev/)
-- [React Router 中文文档](https://react-guide.github.io/react-router-cn/)
-> React Router中文版，[英文版在这儿](https://reacttraining.com/react-router/web/guides/quick-start)
+- [React Router 英文文档](https://reacttraining.com/react-router/web/guides/quick-start)
+> React Router英文文档，暂时没找到好一点的中文翻译！
 - React学习教程
 > [链接地址](https://segmentfault.com/a/1190000014900731)
 - [译]我们为什么要写 super(props)?
