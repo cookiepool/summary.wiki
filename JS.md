@@ -1,4 +1,4 @@
-# 1、JS机制-事件循环Event Loop
+# 1、JS-事件循环Event Loop机制
 - 这一次，彻底弄懂JavaScript执行机制
 > [链接地址](https://juejin.im/post/59e85eebf265da430d571f89)
 - 一次弄懂Event Loop
@@ -15,3 +15,7 @@
 # 3、JS-深拷贝的实现
 - 如何写出一个惊艳面试官的深拷贝?
 > [链接地址](https://juejin.im/post/5d6aa4f96fb9a06b112ad5b1)
+
+# 4、JS-闭包
+- 动画：什么是闭包？
+> [链接地址](https://juejin.im/post/5dc6449ae51d452bd321252c)
