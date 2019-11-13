@@ -25,3 +25,7 @@
 > [链接地址](https://juejin.im/post/5dc28ea66fb9a04a881d1ac0)
 - 这一次，彻底弄懂 Promise 原理
 > [链接地址](https://juejin.im/post/5d6f7c83e51d4561c541a712)
+
+# 6、JS-requestAnimationFrame（动画帧）
+- 深入浅出动画帧
+> [链接地址](https://snayan.github.io/post/2019/in_depth_animation_frame/)
