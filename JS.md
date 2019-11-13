@@ -19,3 +19,9 @@
 # 4、JS-闭包
 - 动画：什么是闭包？
 > [链接地址](https://juejin.im/post/5dc6449ae51d452bd321252c)
+
+# 5、JS-Promise、async和await
+- async/await 原理及执行顺序分析
+> [链接地址](https://juejin.im/post/5dc28ea66fb9a04a881d1ac0)
+- 这一次，彻底弄懂 Promise 原理
+> [链接地址](https://juejin.im/post/5d6f7c83e51d4561c541a712)
