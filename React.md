@@ -32,3 +32,7 @@
 > [链接地址](https://github.com/timarney/react-app-rewired)
 - 解决：react项目中，npm run eject之后生成的webpack配置文件只有webpack.config.js和配置less和ant按需加载的问题
 > [链接地址](https://blog.csdn.net/qq_42190134/article/details/88528852)
+
+# React的技术
+- 根据 React 历史来聊如何理解虚拟 DOM
+> [链接地址](https://juejin.im/post/5dff92286fb9a0164c7bb1b6)
