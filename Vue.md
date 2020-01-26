@@ -29,3 +29,16 @@
 - [链接地址](https://github.com/iview/iview)
 > vuetify 基于vue 2.0的ui组件库
 - [链接地址](https://github.com/vuetifyjs/vuetify)
+
+## Vue响应式原理
+> Vue.js是如何做到数据响应的？
+- [链接地址](https://mp.weixin.qq.com/s/jvHKRh-Qij41gnFRX1qDKw)
+- [链接地址](https://www.zcfy.cc/article/the-best-explanation-of-javascript-reactivity)
+> Vue 进阶系列之响应式原理及实现
+- [链接地址](https://mp.weixin.qq.com/s/X3s4ysLfwclEOXIuKzOK2g)
+> 深入浅出Vue响应式原理
+- [链接地址](https://mp.weixin.qq.com/s/RTkPr5yLq85LFqKmyIOcPw)
+> 为什么Vue3.0不再使用defineProperty实现数据监听？
+- [链接地址](https://mp.weixin.qq.com/s/O8iL4o8oPpqTm4URRveOIA)
+> 一张图理清 Vue 3.0 的响应式系统
+- [链接地址](https://mp.weixin.qq.com/s/eOjJMF6lYLAKVqgR_4O1Kg)
