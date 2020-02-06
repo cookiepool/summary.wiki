@@ -42,3 +42,14 @@
 - [链接地址](https://mp.weixin.qq.com/s/O8iL4o8oPpqTm4URRveOIA)
 > 一张图理清 Vue 3.0 的响应式系统
 - [链接地址](https://mp.weixin.qq.com/s/eOjJMF6lYLAKVqgR_4O1Kg)
+
+- Object.defineProperty的缺点及vue3为什么用proxy（这篇文章里面说defineProperty无法监听数组）
+> [链接地址](https://juejin.im/post/5d5bbb545188253d6e5ec758)
+- ES6 系列之 defineProperty 与 proxy
+> [链接地址](https://juejin.im/post/5be4f7cfe51d453339084530)
+- 为什么Vue3.0使用Proxy实现数据监听？defineProperty表示不背这个锅
+> [链接地址](https://juejin.im/post/5da29a87518825094e37301c)
+- vue3.0 尝鲜 -- 摒弃 Object.defineProperty，基于 Proxy 的观察者机制探索
+> [链接地址](https://juejin.im/post/5bf3e632e51d452baa5f7375)
+- 面试官: 实现双向绑定Proxy比defineproperty优劣如何?
+> [链接地址](https://juejin.im/post/5acd0c8a6fb9a028da7cdfaf)
