@@ -5,6 +5,8 @@
 > [链接地址](https://juejin.im/post/5c3d8956e51d4511dc72c200)
 - 「前端进阶」从多线程到Event Loop全面梳理
 > [链接地址](https://juejin.im/post/5d5b4c2df265da03dd3d73e5)
+- 事件循环机制的那些事
+> [链接地址](https://mp.weixin.qq.com/s/9_hZX_xWSr3Gd1X_2_WOsA)
 
 # 2、JS-call、apply和bind
 - 「干货」细说 call、apply 以及 bind 的区别和用法
