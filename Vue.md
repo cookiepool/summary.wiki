@@ -53,3 +53,7 @@
 > [链接地址](https://juejin.im/post/5bf3e632e51d452baa5f7375)
 - 面试官: 实现双向绑定Proxy比defineproperty优劣如何?
 > [链接地址](https://juejin.im/post/5acd0c8a6fb9a028da7cdfaf)
+
+## Vue之keep-alive
+- Vue / keep-alive
+> [链接地址](https://www.jianshu.com/p/4b55d312d297)
