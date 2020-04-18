@@ -38,4 +38,5 @@
 > [链接地址](https://juejin.im/post/5dff92286fb9a0164c7bb1b6)
 
 # React的最佳实践
-- 
+- React设计模式和最佳实践总结
+[链接地址](https://blog.poetries.top/2019/08/10/react-good-practice/)
