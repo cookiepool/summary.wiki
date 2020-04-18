@@ -36,3 +36,6 @@
 # React的技术
 - 根据 React 历史来聊如何理解虚拟 DOM
 > [链接地址](https://juejin.im/post/5dff92286fb9a0164c7bb1b6)
+
+# React的最佳实践
+- 
